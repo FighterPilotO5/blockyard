@@ -1,0 +1,33 @@
+# Blockyard
+
+Look at your Minecraft schematics (`.nbt`) in 3D with the blocks of your own modpack, change them, see what they cost, and try your Create machines before you build them.
+
+**This is a test version for Windows.** It is made for the modpack of our server (Minecraft 1.21.1). With other mods, recipes and costs can be wrong. Mac and Linux are planned.
+
+**[Download](https://github.com/FighterPilotO5/blockyard/releases)**: take the file `Blockyard-…-windows.zip`. The files called "Source code" are added by GitHub and hold only this page.
+
+## Start
+
+1. Extract the zip (right-click, Extract All). Do not start it from inside the zip.
+2. Open the folder `Blockyard` and double-click `electron.exe`. Nothing is installed.
+3. Choose your modpack in the list. The first start can take a minute.
+
+Your builds are kept in `Documents\Blockyard`. The app only reads the modpack; the one thing it can write there is a build, when you press Add to instance.
+
+Windows may warn, because the app is new and not signed. If it does, please send a screenshot of the warning. Never turn off your virus protection for it.
+
+Keep copies of builds that matter to you.
+
+**Update:** close Blockyard, then replace the folder by the new one. Builds and settings stay where they are.
+
+## Something is wrong
+
+Write to the address below: what you did, what happened, and a screenshot. The logs are in `%LOCALAPPDATA%\Blockyard\logs`. They name folders on your computer, your user name included, so do not post them in public.
+
+## Licence
+
+Free for personal, non-commercial use under the [Blockyard Licence](LICENSE). Please do not pass the download on; share the link to this page instead. The source code is not published. The licences of the software by others are in the download (`THIRD_PARTY_NOTICES.txt`).
+
+Published by FighterPilotO5. Contact: fighterpiloto5@yahoo.com (Discord: fighterpiloto5)
+
+**NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**

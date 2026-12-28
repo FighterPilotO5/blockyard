@@ -1,0 +1,63 @@
+Blockyard Licence, version 1.0
+
+Copyright 2026 FighterPilotO5. All rights reserved, except for what this licence allows.
+
+"Blockyard" means the Blockyard app and the files that come with it, except third-party parts (section 6). "You" means the person who
+installs or uses it. By installing or using Blockyard you agree to this licence. If you do not agree, do not use it, and delete your copy.
+
+1. What you may do
+
+- Install and use Blockyard free of charge, on any number of your own computers, for personal, non-commercial use.
+- Keep backup copies for yourself.
+- Make and share pictures and videos of Blockyard.
+
+2. Your builds are yours
+
+This licence gives the author no rights in the builds, notes and pictures you make with Blockyard. You may use, share and publish them as
+you like.
+
+3. What you may not do
+
+Without the author's written permission, you may not:
+
+- give, upload, sell, rent or otherwise pass on Blockyard or parts of it. Share the link to the official download instead;
+- change Blockyard, or make or pass on changed versions or other works based on its code;
+- decompile, take apart or otherwise extract its source code;
+- remove or change its copyright notices or this licence.
+
+4. No AI control and no automation
+
+Without the author's written permission, you may not:
+
+- connect Blockyard to an MCP (Model Context Protocol) server, an AI model, an AI agent or an AI assistant, or let one operate Blockyard;
+- operate Blockyard with bots, scripts or other programs in place of a person, whether through its interface, its internal connections or its files while it runs;
+- make, publish or pass on tools, add-ons or instructions meant for either of these;
+- get around measures in Blockyard that are there to prevent this.
+
+This does not forbid accessibility aids such as screen readers, voice control and on-screen keyboards, ordinary key remapping, or working
+on your own exported build files with other programs.
+
+5. Where the law gives you more
+
+Nothing here takes away rights that the law gives you and that a licence cannot remove. Where the law allows an act that section 3 or 4
+forbids, that act is allowed as far as the law says.
+
+6. Third-party parts
+
+Blockyard contains software by others, and rules based on the code of some mods. These parts stay under their own licences, listed in
+THIRD_PARTY_NOTICES.txt. Where one of those licences gives you more rights in its part, or sets other conditions for it, that licence
+applies to that part.
+
+Blockyard reads the blocks and textures from your own copy of the game and the modpack. It gives you no rights in either. Blockyard is not
+an official Minecraft product, and it is not approved by or associated with Mojang or Microsoft, nor with the authors of the mods.
+
+7. End of this licence
+
+If you break this licence, your right to use Blockyard ends. You must then stop using it and delete your copies. Your builds stay yours. The
+author may offer later versions under other terms; the version you have stays under the licence it came with.
+
+8. No warranty
+
+Blockyard is provided as it is, without any warranty. What it shows, calculates or simulates may differ from the game. Keep copies of
+builds and worlds that matter to you. As far as the law allows, the author is not liable for any damage or loss from using Blockyard, or
+from not being able to use it.
