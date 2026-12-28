@@ -14,7 +14,11 @@ Look at your Minecraft schematics (`.nbt`) in 3D with the blocks of your own mod
 
 Your builds are kept in `Documents\Blockyard`. The app only reads the modpack; the one thing it can write there is a build, when you press Add to instance.
 
-Windows may warn, because the app is new and not signed. If it does, please send a screenshot of the warning. Never turn off your virus protection for it.
+### "Windows protected your PC"
+
+Windows shows this blue box at the first start, because the app is new and not signed, so Windows does not know it yet. If you downloaded the zip from this page and want to run it, choose **More info**, then **Run anyway**. That allows this one app and turns nothing off.
+
+If Windows or your virus scanner says anything else, for example that it found a threat, do not start the app. Send a screenshot to the address below. Never turn off your virus protection for Blockyard.
 
 Keep copies of builds that matter to you.
 
