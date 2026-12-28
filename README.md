@@ -9,7 +9,7 @@ Look at your Minecraft schematics (`.nbt`) in 3D with the blocks of your own mod
 ## Start
 
 1. Extract the zip (right-click, Extract All). Do not start it from inside the zip.
-2. Open the folder `Blockyard` and double-click `electron.exe`. Nothing is installed.
+2. Open the folder `Blockyard` and double-click `Blockyard.exe`. Nothing is installed.
 3. Choose your modpack in the list. The first start can take a minute.
 
 Your builds are kept in `Documents\Blockyard`. The app only reads the modpack; the one thing it can write there is a build, when you press Add to instance.
