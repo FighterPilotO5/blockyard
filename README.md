@@ -14,6 +14,22 @@ Look at your Minecraft schematics (`.nbt`) in 3D with the blocks of your own mod
 
 Your builds are kept in `Documents\Blockyard`. The app only reads the modpack; the one thing it can write there is a build, when you press Add to instance.
 
+## Add your schematics
+
+**From the modpack** (what you saved in the game with Create's Schematic and Quill):
+
+1. Click **Copy from instance**, above the list on the left.
+2. Tick the schematics you want and click **Copy**.
+3. They are now in the list under **Builds to start from**. Click one to open it.
+
+**From anywhere else** (a download, or a file from a friend): put the `.nbt` file into `Documents\Blockyard\Builds to start from`. It is in the list a few seconds later. Put it right into that folder: folders inside it are not looked at.
+
+Only `.nbt` files work, not `.schem` or `.litematic`.
+
+**Back into the game:** open the build and click **Add to instance**. It is then in the modpack's `schematics` folder, and you can choose it at Create's Schematic Table.
+
+Your originals are never changed: when you change a build and save it, the copy is under **Saved builds**.
+
 ## If Windows or your browser warns you
 
 Blockyard is new and not signed, so Windows and browsers do not know it yet. Go on only if you downloaded the zip from this page.
