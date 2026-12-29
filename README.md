@@ -14,11 +14,35 @@ Look at your Minecraft schematics (`.nbt`) in 3D with the blocks of your own mod
 
 Your builds are kept in `Documents\Blockyard`. The app only reads the modpack; the one thing it can write there is a build, when you press Add to instance.
 
-### "Windows protected your PC"
+## If Windows or your browser warns you
 
-Windows shows this blue box at the first start, because the app is new and not signed, so Windows does not know it yet. If you downloaded the zip from this page and want to run it, choose **More info**, then **Run anyway**. That allows this one app and turns nothing off.
+Blockyard is new and not signed, so Windows and browsers do not know it yet. Go on only if you downloaded the zip from this page.
 
-If Windows or your virus scanner says anything else, for example that it found a threat, do not start the app. Send a screenshot to the address below. Never turn off your virus protection for Blockyard.
+**1. The browser holds the download back** ("isn't commonly downloaded", or something like it)
+
+- **Edge:** open the list of downloads, point at the file, choose the three dots, **Keep**, then **Show more**, then **Keep anyway**.
+- **Chrome and others:** open the list of downloads and choose **Keep** beside the file. The words differ from version to version.
+
+**2. A blue box says "Windows protected your PC"** when you start `Blockyard.exe`
+
+1. Click **More info** (small, under the text).
+2. Click **Run anyway**, which appears then at the bottom.
+
+This allows this one app and turns nothing off. Windows normally asks only once for each download.
+
+To avoid the box: before you extract the zip, right-click it, choose **Properties**, tick **Unblock** at the bottom, and press OK. That tells Windows that you trust this one file.
+
+**3. There is no "Run anyway", or the message names Smart App Control**
+
+Then this computer does not allow unknown apps, and there is no exception for a single one. Please do not turn that protection off for Blockyard. Write to the address below instead.
+
+**4. Anything that names a virus or a threat**
+
+Do not start the app. Send a screenshot to the address below. Never turn off your virus protection for Blockyard.
+
+To be sure that you have the right file, compare its checksum with the one in the release's text. In PowerShell, in the folder of the zip: `Get-FileHash .\Blockyard-*-windows.zip`
+
+## Good to know
 
 Keep copies of builds that matter to you.
 
