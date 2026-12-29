@@ -4,7 +4,7 @@ Look at your Minecraft schematics (`.nbt`) in 3D with the blocks of your own mod
 
 **This is a test version for Windows.** It is made for the modpack of our server (Minecraft 1.21.1). With other mods, recipes and costs can be wrong. Mac and Linux are planned.
 
-**[Download](https://github.com/FighterPilotO5/blockyard/releases)**: take the file `Blockyard-…-windows.zip`. The files called "Source code" are added by GitHub and hold only this page.
+**[Download](https://github.com/FighterPilotO5/blockyard/releases)**: take the file `Blockyard-…-windows.zip`. The files with `update` in their name are for Blockyard's own update. The files called "Source code" are added by GitHub and hold only this page.
 
 ## Start
 
@@ -22,7 +22,7 @@ If Windows or your virus scanner says anything else, for example that it found a
 
 Keep copies of builds that matter to you.
 
-**Update:** close Blockyard, then replace the folder by the new one. Builds and settings stay where they are.
+**Update:** in Blockyard, Help, Check for updates. It fetches the new version from this page, checks the publisher's signature, and opens again by itself. Builds, settings and unsaved work stay. Blockyard goes to the internet only when you press that. By hand: close Blockyard, then replace the folder by the new one.
 
 ## Something is wrong
 
